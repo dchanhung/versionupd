@@ -1,0 +1,24 @@
+{
+  "status": "yes",
+  "version": "1.0.1",
+  "version_text": "Version {current} → {latest}",
+  "brand": "UPDATE • SECURITY",
+  "title": "Ứng dụng đã được cập nhật",
+  "message": "Vui lòng tải phiên bản mới nhất để tiếp tục sử dụng!",
+  "countdown": "Ứng dụng sẽ thoát sau {seconds}s",
+  "button": "Cập nhật ngay",
+  "timeout": 10,
+  "link": "https://yourwebsite.com/download",
+  "colors": {
+    "brand": "#B88AFF",
+    "title": "#FFFFFF",
+    "version": "#FFD700",
+    "message": "#B88AFF",
+    "countdown": "#FF5555",
+    "button_text": "#FFFFFF",
+    "button_background": "#803DE0",
+    "card_border": "#B88AFF",
+    "card_background": "#1B1028",
+    "background": "#09060F"
+  }
+}
