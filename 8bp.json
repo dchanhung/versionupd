@@ -1,5 +1,5 @@
 {
-  "status": "yes",
+  "status": "no",
   "version": "1.0.1",
   "version_text": "Version {current} → {latest}",
   "brand": "UPDATE NEW VERSION",
@@ -8,7 +8,7 @@
   "countdown": "Ứng dụng sẽ thoát sau {seconds}s",
   "button": "Cập nhật ngay",
   "timeout": 10,
-  "link": "https://yourwebsite.com/download",
+  "link": "https://appdrop.sh/install/dt_Svon9",
   "colors": {
     "brand": "#B88AFF",
     "title": "#FFFFFF",
